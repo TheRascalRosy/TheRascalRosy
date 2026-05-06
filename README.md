@@ -6,7 +6,7 @@
 
 ⠀⠀⠀⠀⠀
 <p align="center">
-<img src="https://i.ibb.co/rGhS2DXP/17-1.png">
+<img src="[https://i.ibb.co/rGhS2DXP/17-1.png](https://files.catbox.moe/ktxxw1.png)">
 <p align="center">
 
 
