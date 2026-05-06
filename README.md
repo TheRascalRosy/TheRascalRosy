@@ -6,7 +6,7 @@
 
 ⠀⠀⠀⠀⠀
 <p align="center">
-<img src="https://files.catbox.moe/ktxxw1.png">
+<img src="https://files.catbox.moe/ktxxw1.png>
 <p align="center">
 
 
