@@ -2,7 +2,6 @@
 <a href="https://ytu.be/ewMfubDZm7Y?si=a6JUvCZ6f1y1E6ZM">๑ᵔ⤙ᵔ๑
 <p align="center">
 
-<img src="https://64.media.tumblr.com/6607e08ffd9ef6695017e0662a020155/4637d9dcfe8e5031-8b/s75x75_c1/e96a7619b96ee98168ead1eadc62431f3be9aa0f.gif"> ﹒  ◠       *YAY*⠀⠀ now⠀⠀ **it's** , ⠀⠀ my⠀⠀  turn.⠀⠀  ⠀⠀⠀ ⠀⠀⠀⠀ 
 
 ⠀⠀⠀⠀⠀
 <p align="center">
